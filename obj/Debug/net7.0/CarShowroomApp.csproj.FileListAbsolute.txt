@@ -1,0 +1,315 @@
+D:\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.AssemblyReference.cache
+D:\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.AssemblyInfoInputs.cache
+D:\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.AssemblyInfo.cs
+D:\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.CoreCompileInputs.cache
+D:\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.exe
+D:\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.deps.json
+D:\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.runtimeconfig.json
+D:\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.dll
+D:\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.pdb
+D:\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.dll
+D:\CarShowroomApp\obj\Debug\net7.0\refint\CarShowroomApp.dll
+D:\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.pdb
+D:\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.genruntimeconfig.cache
+D:\CarShowroomApp\obj\Debug\net7.0\ref\CarShowroomApp.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.exe
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.deps.json
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.runtimeconfig.json
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.pdb
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.AssemblyReference.cache
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.AssemblyInfoInputs.cache
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.AssemblyInfo.cs
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.CoreCompileInputs.cache
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.dll
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\refint\CarShowroomApp.dll
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.pdb
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.genruntimeconfig.cache
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\ref\CarShowroomApp.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\testhost.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\testhost.exe
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\xunit.runner.reporters.netcoreapp10.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\xunit.runner.utility.netcoreapp10.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.Utilities.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\Newtonsoft.Json.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\NuGet.Frameworks.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\xunit.abstractions.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\xunit.assert.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\xunit.core.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\xunit.execution.dotnet.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\C# task\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\C# task\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.CopyComplete
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\testhost.exe
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\testhost.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.runner.reporters.netcoreapp10.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.runner.utility.netcoreapp10.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.exe
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.deps.json
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.runtimeconfig.json
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.pdb
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.Utilities.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Newtonsoft.Json.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\NuGet.Frameworks.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.abstractions.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.assert.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.core.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.execution.dotnet.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.AssemblyReference.cache
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.AssemblyInfoInputs.cache
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.AssemblyInfo.cs
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.CoreCompileInputs.cache
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.CopyComplete
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\refint\CarShowroomApp.dll
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.pdb
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.genruntimeconfig.cache
+D:\Working Files\git\Training\2023\Vijaya\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\ref\CarShowroomApp.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\testhost.exe
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\testhost.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.runner.reporters.netcoreapp10.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.runner.utility.netcoreapp10.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.exe
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.deps.json
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.runtimeconfig.json
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\CarShowroomApp.pdb
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.TestPlatform.Utilities.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\Newtonsoft.Json.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\NuGet.Frameworks.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.abstractions.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.assert.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.core.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\xunit.execution.dotnet.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\bin\Debug\net7.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.AssemblyReference.cache
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.AssemblyInfoInputs.cache
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.AssemblyInfo.cs
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.CoreCompileInputs.cache
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.csproj.CopyComplete
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\refint\CarShowroomApp.dll
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.pdb
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\CarShowroomApp.genruntimeconfig.cache
+D:\TaskBackUp\CarShowroomUnitTesting\CarShowroomApp\obj\Debug\net7.0\ref\CarShowroomApp.dll
